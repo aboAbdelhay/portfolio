@@ -81,7 +81,8 @@ td a+a{margin-left:16px}
 .end p{margin-top:12px}
 
 @media(max-width:800px){
- .top nav a:first-child{width:100%}
+ .top nav a:first-child{display:none}
+ .top nav{column-gap:18px}
  .hero,.job,.p,.end .in{grid-template-columns:minmax(0,1fr)}
  .hero>div{padding-bottom:0}
  .hero img{aspect-ratio:1}
