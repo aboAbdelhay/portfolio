@@ -1,1155 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      rel="shortcut icon"
-      href="image/Ahmed Sayed Front-End .jpg"
-      type="image/x-icon"
-    />
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="css/all.css" />
-    <link rel="stylesheet" href="css/bootstrap.min.css" />
-    <link rel="stylesheet" href="css/animate.css" />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <!-- start up -->
-    <div class="up hidden" id="up">
-      <i class="fas fa-arrow-up"></i>
-    </div>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ahmed Sayed Abdelhay, Full-Stack Developer</title>
+<meta name="claude:search" content="Portfolio of a full-stack developer: work experience, projects with live links and code, skills, certificates and contact details. Yellow opening section with a photo, white pages below.">
+<meta name="description" content="Full-stack developer in Cairo working with React, Node.js and Mendix. Projects, experience, certificates and CV.">
+<meta property="og:title" content="Ahmed Sayed Abdelhay, Full-Stack Developer">
+<meta property="og:description" content="React, Node.js and Mendix. Projects, experience, certificates and CV.">
+<meta property="og:image" content="https://aboabdelhay.github.io/portfolio/img/ahmed.jpg">
+<link rel="icon" href="img/ahmed.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+<div class="in">
+<nav aria-label="Main"><a href="#top">Ahmed Sayed Abdelhay</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></nav>
+<div class="hero" id="top">
+<div>
+<h1>Ahmed Sayed Abdelhay</h1>
+<p class="role">Full-Stack Developer: React, Node.js and Mendix</p>
+<p class="lead">I build web apps and internal business systems, from the first conversation with the people who will use them to the finished screen.</p>
+<div class="go"><a href="cv/Ahmed_Sayed_Abdelhay_CV.pdf">Open my CV</a><a href="#projects">See projects</a></div>
+</div>
+<img src="img/ahmed.jpg" width="640" height="640" alt="Ahmed Sayed Abdelhay">
+</div>
+</div>
+</header>
+<main>
+<section id="experience"><div class="in">
+<h2>Experience</h2>
+<div class="job" style="margin-top:36px">
+<div><h3>Software Developer, Zeta Pharma</h3><p class="when">April 2025 to present, Cairo</p>
+<p class="wide">I am part of the team that built the company’s internal platform in Mendix from the first step. It serves a company with more than 1,300 employees.</p></div>
+<ul>
+<li><b>HR</b>Employee registration, personal data, contracts and terminations.</li>
+<li><b>Employee services</b>Self-service, medical insurance, expenses and vacations.</li>
+<li><b>IT ticketing</b>A new interface with its own SCSS theme, now in progress.</li>
+<li><b>Requirements and data</b>Meeting departments, turning their needs into features, and designing the databases behind them.</li>
+</ul>
+<div><h3>Web Development Intern, 7Roads</h3><p class="when">February to April 2023, Giza</p></div>
+<p>Three months of training in React: Hooks, the Context API, lazy loading and memoization. <a href="certificates/7roads-training.jpg">See the certificate</a></p>
+</div>
+</div></section>
 
-    <!-- end up -->
-    <!-- !start navbar -->
-    <header id="navbar">
-      <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container">
-          <a class="navbar-brand logo wow slideInLeft" href="#">Portfolio</a>
-          <button
-            class="navbar-toggler border-0 shadow-none"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarSupportedContent"
-            aria-controls="navbarSupportedContent"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-          >
-            <span>
-              <i class="fas fa-bars toggle"></i>
-            </span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul
-              class="navbar-nav ms-auto mb-2 mb-lg-0 text-md-left text-center wow slideInRight"
-            >
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#"
-                  >Home
-                </a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#about">About</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#services">skils</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#works">Works</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#contact">Contact</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </nav>
-    </header>
-    <!-- !end navbar -->
-    <main>
-      <!-- *start home -->
-      <section id="home" class="min-vh-100">
-        <div class="container">
-          <div
-            class="caption d-flex justify-content-center align-items-center vh-100 flex-column"
-          >
-            <h3 class="text-white fw-bold wow slideInDown">Hello</h3>
-            <h4 class="text-white text-center wow slideInLeft">
-              <span id="element"></span>
-            </h4>
-            <div class="d-flex align-items-center gap-2 mt-4 wow slideInRight">
-              <div class="icon">
-                <a
-                  href="https://www.facebook.com/profile.php?id=100010881736331&mibextid=ZbWKwL
-                "
-                  target="_blank"
-                >
-                  <i class="fab fa-facebook-f"></i>
-                </a>
-              </div>
-              <div class="icon">
-                <a href="https://twitter.com/Ahmed_Sayed_Abd" target="_blank">
-                  <i class="fab fa-twitter"></i
-                ></a>
-              </div>
-              <div class="icon">
-                <a
-                  href="https://www.linkedin.com/in/ahmed-sayed-abdelhay"
-                  target="_blank"
-                >
-                  <i class="fab fa-linkedin-in"></i>
-                </a>
-              </div>
-              <div class="icon">
-                <a href="https://github.com/aboAbdelhay" target="_blank"
-                  ><i class="fab fa-github"></i
-                ></a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- *end home -->
-      <!-- ?start about -->
-      <section id="about" class="py-5">
-        <div class="container my-5">
-          <div class="row g-4 align-items-center">
-            <div class="col-md-4 wow slideInLeft">
-              <img
-                src="image/Ahmed Sayed Front-End 2.jpg"
-                alt="about image ahmed sayed"
-                class="w-100"
-              />
-            </div>
-            <div class="col-md-8 wow slideInRight">
-              <div class="about">
-                <h3 class="wow wobble">About Me.</h3>
-                <span>Front-End Developer ,React.js</span>
-                <p class="about-text">
-                  I am <span>Ahmed Sayed Abdelhay</span> Specializing in creating static and dynamic web applications using MongoDB, Express.js, React.js, and Node.js. Proficient
-                  in HTML, CSS, and JavaScript, with expertise in frameworks like Bootstrap, Tailwind, and Next.js. Experienced in
-                  developing e-commerce platforms with Redux Toolkit and React, building RESTful APIs, and integrating databases.
-                  Skilled in leveraging AI to enhance functionality, performance, and user experience.
-                </p>
-                <div
-                  class="progress"
-                  role="progressbar"
-                  aria-label="Example with label"
-                  aria-valuenow="25"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                >
-                  <div
-                    class="progress-bar justify-content-between flex-row align-items-center px-3"
-                    style="width: 95%"
-                  >
-                    <span>Html</span><span>95%</span>
-                  </div>
-                </div>
-                <div
-                  class="progress"
-                  role="progressbar"
-                  aria-label="Example with label"
-                  aria-valuenow="25"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                >
-                  <div
-                    class="progress-bar justify-content-between flex-row align-items-center px-3"
-                    style="width: 85%"
-                  >
-                    <span>Css </span><span>85%</span>
-                  </div>
-                </div>
-                <div
-                  class="progress"
-                  role="progressbar"
-                  aria-label="Example with label"
-                  aria-valuenow="25"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                >
-                  <div
-                    class="progress-bar justify-content-between flex-row align-items-center px-3"
-                    style="width: 90%"
-                  >
-                    <span>JavaScript</span><span>90%</span>
-                  </div>
-                </div>
-                <div
-                  class="progress"
-                  role="progressbar"
-                  aria-label="Example with label"
-                  aria-valuenow="25"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                >
-                  <div
-                    class="progress-bar justify-content-between flex-row align-items-center px-3"
-                    style="width: 95%"
-                  >
-                    <span>React</span><span>95%</span>
-                  </div>
-                </div>
-                <div
-                  class="progress"
-                  role="progressbar"
-                  aria-label="Example with label"
-                  aria-valuenow="25"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                >
-                  <div
-                    class="progress-bar justify-content-between flex-row align-items-center px-3"
-                    style="width: 95%"
-                  >
-                    <span>MongoDB</span><span>95%</span>
-                  </div>
-                </div>
+<section id="projects" class="work"><div class="in">
+<h2>Projects</h2>
+<article class="p"><a href="https://dokkanak.web.app/demo"><img src="img/dokkanak.jpg" width="1200" height="750" alt="Dokkanak home screen with today’s sales and the stock shown as shelves"></a>
+<div><h3>Dokkanak</h3><p>Runs a shop from a phone or computer: stock, sales, invoices, barcode scanning, stock counts and profit reports. The owner and the seller see different things, and the server enforces it, with automated tests on the access rules.</p>
+<p class="t">JavaScript, Firebase, Playwright. Interface in Arabic.</p><div class="l"><a href="https://dokkanak.web.app/demo">Try the demo</a></div></div></article>
+<article class="p"><a href="https://fresh-cart-alpha.vercel.app/"><img src="img/fresh-cart.jpg" loading="lazy" width="1200" height="659" alt="Fresh Cart product list"></a>
+<div><h3>Fresh Cart</h3><p>An online store front end: sign-up, product browsing, wishlist, cart, addresses, order history and Stripe checkout. It uses the store API from Route Academy.</p>
+<p class="t">React, React Query, Context API, Tailwind CSS</p><div class="l"><a href="https://fresh-cart-alpha.vercel.app/">Open the site</a><a href="https://github.com/aboAbdelhay/fresh-cart">View code</a></div></div></article>
+<article class="p"><pre tabindex="0" aria-label="Some of the API routes"><b>POST</b>   /user/signup
+<b>POST</b>   /user/signin
+<b>POST</b>   /company/add        HR only
+<b>GET</b>    /company/applications
+<b>POST</b>   /job/add            HR only
+<b>POST</b>   /job/filter
+<b>POST</b>   /job/apply/:jobId   PDF resume</pre>
+<div><h3>Job Search API</h3><p>The back end of a job board, with HR and applicant roles. HR users manage companies and posts. Applicants filter jobs and apply with a PDF resume, stored on Cloudinary.</p>
+<p class="t">Node.js, Express.js, MongoDB, JWT, Joi</p><div class="l"><a href="https://github.com/aboAbdelhay/Job-Search-App">View code</a></div></div></article>
+<article class="p"><a href="https://mahmoud-kahraba.web.app"><img src="img/mahmoud-kahraba.jpg" loading="lazy" width="1200" height="750" alt="Mahmoud Kahraba home page, with a lens that shows the bricks behind a wall"></a>
+<div><h3>Mahmoud Kahraba</h3><p>A site for an electrical contractor. Each apartment gets a QR code that opens photos of its walls before plastering, so nobody drills into a hidden wire. I worked as an electrician, and I had that problem myself.</p>
+<p class="t">JavaScript, Firebase. Interface in Arabic, with sample apartments.</p><div class="l"><a href="https://mahmoud-kahraba.web.app">Open the site</a></div></div></article>
+<article class="p"><a href="https://deen-w-donia.web.app"><img src="img/deen-w-donia.jpg" loading="lazy" width="1200" height="750" alt="Deen w Donia start screen"></a>
+<div><h3>Deen w Donia</h3><p>A free personal organiser for worship, money, health, habits and notes. It installs on a phone, works offline and keeps the data on the user’s own device. Made with Ali Magdy, who started it.</p>
+<p class="t">JavaScript, offline web app, Google Drive backup. Interface in Arabic.</p><div class="l"><a href="https://deen-w-donia.web.app">Open the app</a></div></div></article>
+<article class="p"><pre tabindex="0" aria-label="Pages in the app">src/app
+  (pages)
+    <b>login</b>
+    <b>register</b>
+    <b>profile</b>
+    <b>single/[id]</b>
+  _components
+src/redux/slices
+  loginSlice.ts
+  postsSlice.ts</pre>
+<div><h3>Social Media App</h3><p>A social feed with login, registration, profile and single-post pages, written in TypeScript on the Next.js app router.</p>
+<p class="t">Next.js 14, TypeScript, Redux Toolkit, Material UI</p><div class="l"><a href="https://github.com/aboAbdelhay/social-media-app">View code</a></div></div></article>
+</div></section>
 
-                <div class="buttons mt-5">
-                  <a
-                    class="btn btn1"
-                    href="https://flowcv.com/resume/evcu99v3be"
-                    target="_blank"
-                    >Download C.V</a
-                  >
-                  <a class="btn btn2" href="#contact">Contact Me</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- ?end  about-->
-      <!-- !start services -->
-      <section id="services" class="py-5 my-5">
-        <div class="title">
-          <h2 class="wow wobble">Skills.</h2>
-        </div>
-        <div class="container">
-          <div class="row g-4 my-5">
-            <div class="col-md-3 wow slideInLeft">
-              <div class="box rounded-4 text-center shadow py-5">
-                <div class="icon mt-3"><i class="fab fa-html5"></i></div>
-                <h3 class="mt-3">HTML</h3>
-              </div>
-            </div>
-            <div class="col-md-3 wow rotateIn">
-              <div class="box rounded-4 text-center shadow py-5">
-                <div class="icon mt-3">
-                  <i class="fab fa-css3"></i>
-                </div>
-                <h3 class="mt-3">CSS</h3>
-              </div>
-            </div>
-            <div class="col-md-3 wow rotateIn">
-              <div class="box rounded-4 text-center shadow py-5">
-                <div class="icon mt-3">
-                  <i class="fab fa-bootstrap"></i>
-                </div>
-                <h3 class="mt-3">Bootstrap</h3>
-              </div>
-            </div>
-            <div class="col-md-3 wow slideInRight">
-              <div class="box rounded-4 text-center shadow py-5">
-                <div class="icon mt-3">
-                  <i class="fas fa-wind"></i>
-                </div>
-                <h3 class="mt-3">Tailwind</h3>
-              </div>
-            </div>
-            <div class="col-md-3 wow slideInLeft">
-              <div class="box rounded-4 text-center shadow py-5">
-                <div class="icon mt-3">
-                  <i class="fab fa-js"></i>
-                </div>
-                <h3 class="mt-3">JavaScript</h3>
-              </div>
-            </div>
-            <div class="col-md-3 wow rotateIn">
-              <div class="box rounded-4 text-center shadow py-5">
-                <div class="icon mt-3">
-                  <i class="fas fa-t"></i>
-                </div>
-                <h3 class="mt-3">Typescript</h3>
-              </div>
-            </div>
-            <div class="col-md-3 wow rotateIn">
-              <div class="box rounded-4 text-center shadow py-5">
-                <div class="icon mt-3"><i class="fab fa-react"></i></div>
-                <h3 class="mt-3">React</h3>
-              </div>
-            </div>
-            <div class="col-md-3 wow slideInRight">
-              <div class="box rounded-4 text-center shadow py-5">
-                <div class="icon mt-3"><i class="fas fa-n"></i></div>
-                <h3 class="mt-3">Next</h3>
-              </div>
-            </div>
-            <div class="col-md-3 wow slideInLeft">
-              <div class="box rounded-4 text-center shadow py-5">
-                <div class="icon mt-3">
-                  <i class="fab fa-js"></i>
-                </div>
-                <h3 class="mt-3">Node.js</h3>
-              </div>
-            </div>
-            <div class="col-md-3 wow rotateIn">
-              <div class="box rounded-4 text-center shadow py-5">
-                <div class="icon mt-3">
-                  <i class="fas fa-t"></i>
-                </div>
-                <h3 class="mt-3">Express.js</h3>
-              </div>
-            </div>
-            <div class="col-md-3 wow rotateIn">
-              <div class="box rounded-4 text-center shadow py-5">
-                <div class="icon mt-3"><i class="fab fa-react"></i></div>
-                <h3 class="mt-3">MongoDB</h3>
-              </div>
-            </div>
-            <div class="col-md-3 wow slideInRight">
-              <div class="box rounded-4 text-center shadow py-5">
-                <div class="icon mt-3"><i class="fas fa-n"></i></div>
-                <h3 class="mt-3">Mongoose</h3>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- !end  services-->
-      <!-- *start works -->
-      <section id="works" class="py-5 my-5">
-        <div class="title">
-          <h2 class="wow wobble">Works.</h2>
-        </div>
-        <ul
-          class="nav nav-pills my-5 justify-content-center"
-          id="pills-tab"
-          role="tablist"
-        >
-          <li class="nav-item" role="presentation">
-            <button
-              class="nav-link active"
-              id="pills-all-tab"
-              data-bs-toggle="pill"
-              data-bs-target="#pills-all"
-              type="button"
-              role="tab"
-              aria-controls="pills-all"
-              aria-selected="true"
-            >
-              Best projects
-            </button>
-          </li>
-          <li class="nav-item" role="presentation">
-            <button
-              class="nav-link"
-              id="pills-brand-tab"
-              data-bs-toggle="pill"
-              data-bs-target="#pills-brand"
-              type="button"
-              role="tab"
-              aria-controls="pills-brand"
-              aria-selected="true"
-            >
-              Simple
-            </button>
-          </li>
-          <li class="nav-item" role="presentation">
-            <button
-              class="nav-link"
-              id="pills-design-tab"
-              data-bs-toggle="pill"
-              data-bs-target="#pills-design"
-              type="button"
-              role="tab"
-              aria-controls="pills-design"
-              aria-selected="true"
-            >
-              Js Native
-            </button>
-          </li>
-          <li class="nav-item" role="presentation">
-            <button
-              class="nav-link"
-              id="pills-graphic-tab"
-              data-bs-toggle="pill"
-              data-bs-target="#pills-graphic"
-              type="button"
-              role="tab"
-              aria-controls="pills-graphic"
-              aria-selected="true"
-            >
-              React
-            </button>
-          </li>
-        </ul>
-        <div class="tab-content" id="pills-tabContent">
-          <div
-            class="tab-pane fade show active"
-            id="pills-all"
-            role="tabpanel"
-            aria-labelledby="pills-all-tab"
-            tabindex="0"
-          >
-            <div class="container">
-              <div class="row justify-content-center align-items-center g-4">
-                <div class="col-md-4 wow bounceInLeft">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/freshCart.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Fresh Cart</h3>
-                      <p>
-                        The 'Fresh Cart' website provides a modern shopping
-                        experience with a focus on fresh produce and groceries.
-                        It features a clean and user-friendly interface,
-                        designed to make online shopping simple and visually
-                        appealing.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/fresh-cart"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://fresh-cart-alpha.vercel.app/"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInDown">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/yummey.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Yummy</h3>
-                      <p>
-                        The 'Yummy' website offers a delightful collection of
-                        recipes and culinary tips. It features an attractive,
-                        user-friendly interface with a focus on providing
-                        easy-to-follow instructions and mouth-watering visuals.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/yummy"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a href="https://yummy-gray.vercel.app/" target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInRight">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/gameOver.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Game Over</h3>
-                      <p>
-                        The 'Game Over' website offers a fun and interactive
-                        platform for gaming enthusiasts. It features engaging
-                        content and a vibrant design, focusing on user
-                        experience and dynamic visuals to enhance the gaming
-                        experience.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/game-over"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/game-over"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInLeft">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/weather.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Weather</h3>
-                      <p>
-                        The 'Weather' website provides real-time weather updates
-                        and forecasts, designed to keep users informed. It
-                        features a sleek and intuitive interface, focusing on
-                        accurate data and clear visuals for an enhanced weather
-                        experience.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/weather"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/weather"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInUp">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/flight.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Flight</h3>
-                      <p>
-                        The 'Flight' website offers a dynamic platform for
-                        exploring air travel options and booking flights. It
-                        features an intuitive design with a focus on seamless
-                        navigation and visually appealing elements to enhance
-                        the travel planning experience.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/flight"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/flight"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInRight">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/mealify.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Mealify</h3>
-                      <p>
-                        The 'Mealify' website provides a comprehensive guide to
-                        meal planning and recipes, designed to help users make
-                        informed choices. It features a clean and intuitive
-                        interface, focusing on easy navigation and appetizing to
-                        cooking experience.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/mealify"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/mealify"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div
-            class="tab-pane fade"
-            id="pills-brand"
-            role="tabpanel"
-            aria-labelledby="pills-brand-tab"
-            tabindex="0"
-          >
-            <div class="container">
-              <div class="row justify-content-center align-items-center g-4">
-                <div class="col-md-4 wow bounceInLeft">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/bakery.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>bakery</h3>
-                      <p>
-                        The "Baking" website features a collection of recipes
-                        and baking tips, designed to inspire and guide baking
-                        enthusiasts. It showcases a clean and user-friendly
-                        interface, with a focus on providing easy-to-follow
-                        instructions and beautiful visuals.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/baking"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/baking"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInDown">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/rocker.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Rocker</h3>
-                      <p>
-                        The 'Rocker' website features a vibrant celebration of
-                        rock music, designed to captivate and engage music
-                        enthusiasts. It showcases a modern and interactive
-                        interface, with a focus on dynamic content and stunning
-                        visuals for a captivating.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/rocker"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/rocker"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInRight">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/fokir.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>fokir</h3>
-                      <p>
-                        The 'Fokir' website offers a modern and innovative
-                        approach to showcasing creative projects and ideas. It
-                        features an interactive design with a focus on user
-                        engagement and visually appealing elements that enhance
-                        the overall experience.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/fokir"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/fokir"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInLeft">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/mealify.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Mealify</h3>
-                      <p>
-                        The 'Mealify' website provides a comprehensive guide to
-                        meal planning and recipes, designed to help users make
-                        informed choices. It features a clean and intuitive
-                        interface, focusing on easy navigation and appetizing to
-                        cooking experience.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/mealify"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/mealify"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInUp">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/devFolio.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>DevFolio</h3>
-                      <p>
-                        The 'DevFolio' website is a portfolio platform for
-                        showcasing development projects and skills. It features
-                        a sleek, modern design with a focus on clear
-                        presentation and easy navigation, highlighting work and
-                        achievements in a professional manner.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/devfolio"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/devfolio"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInRight">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/flight.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Flight</h3>
-                      <p>
-                        The 'Flight' website offers a dynamic platform for
-                        exploring air travel options and booking flights. It
-                        features an intuitive design with a focus on seamless
-                        navigation and visually appealing elements to enhance
-                        the travel planning experience.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/flight"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/flight"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div
-            class="tab-pane fade"
-            id="pills-design"
-            role="tabpanel"
-            aria-labelledby="pills-design-tab"
-            tabindex="0"
-          >
-            <div class="container">
-              <div class="row justify-content-center align-items-center g-4">
-                <div class="col-md-4 wow bounceInLeft">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/bookmark.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Bookmarker</h3>
-                      <p>
-                        The 'Bookmark' website provides a streamlined tool for
-                        managing and organizing web links. It features a clean,
-                        user-friendly interface with a focus on simplicity and
-                        efficiency, making it easy to save and access your
-                        favorite sites.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/bookmark"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/bookmark"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInDown">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/loginSystem.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Smart Login</h3>
-                      <p>
-                        The 'Smart Login' website offers a secure and intuitive
-                        login system designed to enhance user authentication. It
-                        features a modern, user-friendly interface with a focus
-                        on simplicity and efficient access to your accounts.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/smart-login"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/smart-login"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInRight">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/weather.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Weather</h3>
-                      <p>
-                        The 'Weather' website provides real-time weather updates
-                        and forecasts, designed to keep users informed. It
-                        features a sleek and intuitive interface, focusing on
-                        accurate data and clear visuals for an enhanced weather
-                        experience.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/weather"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/weather"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInLeft">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/gameOver.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Game Over</h3>
-                      <p>
-                        The 'Game Over' website offers a fun and interactive
-                        platform for gaming enthusiasts. It features engaging
-                        content and a vibrant design, focusing on user
-                        experience and dynamic visuals to enhance the gaming
-                        experience.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/game-over"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/game-over"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInUp">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/egyptianParty.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Egyptian Party</h3>
-                      <p>
-                        The 'Egyptian Party' website celebrates Egyptian culture
-                        with vibrant, engaging content. It features a lively
-                        design and user- friendly interface, focusing on
-                        showcasing cultural events and traditions in an
-                        immersive way.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/egyptian-party"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://aboabdelhay.github.io/egyptian-party"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInRight">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/yummey.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Yummy</h3>
-                      <p>
-                        The 'Yummy' website offers a delightful collection of
-                        recipes and culinary tips. It features an attractive,
-                        user-friendly interface with a focus on providing
-                        easy-to-follow instructions and mouth-watering visuals.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/yummy"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a href="https://yummy-gray.vercel.app/" target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div
-            class="tab-pane fade"
-            id="pills-graphic"
-            role="tabpanel"
-            aria-labelledby="pills-graphic-tab"
-            tabindex="0"
-          >
-            <div class="container">
-              <div class="row justify-content-center align-items-center g-4">
-                <div class="col-md-4 wow bounceInLeft">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img
-                        src="image/startFramework.png"
-                        class="w-100"
-                        alt=""
-                      />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Start Framework</h3>
-                      <p>
-                        The 'Start Framework' portfolio showcases a range of web
-                        development projects with a clean, modern design. It
-                        features an intuitive layout and engaging visuals,
-                        focusing on presenting skills and achievements
-                        effectively.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/start-framework"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://start-framework-n3wu.vercel.app/"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4 wow bounceInRight">
-                  <div class="box rounded-4 overflow-hidden">
-                    <div class="img overflow-hidden">
-                      <img src="image/freshCart.png" class="w-100" alt="" />
-                    </div>
-                    <div class="info px-2 py-3">
-                      <h3>Fresh Cart</h3>
-                      <p>
-                        The 'Fresh Cart' website provides a modern shopping
-                        experience with a focus on fresh produce and groceries.
-                        It features a clean and user-friendly interface,
-                        designed to make online shopping simple and visually
-                        appealing.
-                      </p>
-                      <div
-                        class="d-flex align-items-center justify-content-center gap-3"
-                      >
-                        <a
-                          href="https://github.com/aboAbdelhay/fresh-cart"
-                          target="_blank"
-                          ><i class="fab fa-github"></i> GitHub</a
-                        >
-                        <a
-                          href="https://fresh-cart-alpha.vercel.app/"
-                          target="_blank"
-                          ><i class="fas fa-link"></i> Demo</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- *end  works-->
-      <!-- !start contact -->
-      <section id="contact" class="py-5">
-        <div class="title">
-          <h2 class="wow wobble">Contact Us.</h2>
-        </div>
-        <div class="container">
-          <div class="row justify-content-center g-4 my-5">
-            <div class="col-md-4 wow bounceInLeft">
-              <div
-                class="box text-center d-flex justify-content-center align-items-center flex-column gap-2"
-              >
-                <div class="icon">
-                  <i class="fas fa-location-arrow"></i>
-                </div>
-                <h3>Address</h3>
-                <p>Cairo - Egypt</p>
-              </div>
-            </div>
-            <div class="col-md-4 wow bounceInDown">
-              <a
-                href="mailto:ahmed.sayed.abdelhay7@gmail.com"
-                class="box text-center d-flex justify-content-center align-items-center flex-column gap-2"
-              >
-                <div class="icon"><i class="fas fa-envelope"></i></div>
-                <h3>Email</h3>
-                <p>ahmed.sayed.abdelhay7@gmail.com</p>
-              </a>
-            </div>
-            <div class="col-md-4 wow bounceInRight">
-              <a
-                href="tel:01288497323"
-                class="box text-center d-flex justify-content-center align-items-center flex-column gap-2"
-              >
-                <div class="icon"><i class="fas fa-phone"></i></div>
-                <h3>Phone</h3>
-                <p>+20 01288497323</p>
-              </a>
-            </div>
-            ​
-            <form action="mailto:ahmed.sayed.abdelhay7@gmail.com" method="GET">
-              <div class="row justify-content-center">
-                <div class="col-md-10">
-                  <div class="row justify-content-center">
-                    <div class="col-md-6 wow bounceInLeft">
-                      <input
-                        type="text"
-                        name="name"
-                        id="name"
-                        placeholder="Name"
-                        class="form-control"
-                        required
-                      />
-                    </div>
-                    <div class="col-md-6 wow bounceInUp">
-                      <input
-                        type="email"
-                        name="email"
-                        id="email"
-                        placeholder="Email"
-                        class="form-control"
-                        required
-                      />
-                    </div>
-                    <div class="col-md-12 wow bounceInRight">
-                      <textarea
-                        name="message"
-                        id="message"
-                        placeholder="message"
-                        class="form-control"
-                        required
-                      ></textarea>
-                    </div>
-                    <button type="submit" class="btn">Submit</button>
-                  </div>
-                </div>
-              </div>
-            </form>
-          </div>
-        </div>
-      </section>
-      <!-- !end  contact-->
-    </main>
-    <!-- ?start footer -->
-    <footer id="footer" class="py-4">
-      <div class="container d-flex justify-content-center align-items-center">
-        <p class="m-0 text-white text-center">
-          Copy Right 2024 &copy; By abo Abdelhay All Rights Reserved
-        </p>
-      </div>
-    </footer>
-    <!-- ?end  footer-->
-    <script src="js/jquery.js"></script>
-    <script src="js/wow.min.js"></script>
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    <script src="js/bootstrap.bundle.min.js"></script>
-    <script src="js/style.js"></script>
-  </body>
+<section id="earlier"><div class="in">
+<h2>Earlier and smaller projects</h2>
+<table><thead><tr><th>Project</th><th>What it does</th><th>Built with</th><th>Links</th></tr></thead><tbody>
+<tr><td>Start Framework</td><td>Multi-page portfolio template with routing</td><td>React, Tailwind CSS</td><td><a href="https://start-framework-n3wu.vercel.app/" aria-label="Start Framework live site">Live</a><a href="https://github.com/aboAbdelhay/start-framework" aria-label="Start Framework code">Code</a></td></tr>
+<tr><td>Customer Transactions</td><td>Customer table with a transactions chart</td><td>React, Chart.js</td><td><a href="https://github.com/aboAbdelhay/jop-fair" aria-label="Customer Transactions code">Code</a></td></tr>
+<tr><td>Transactions Dashboard</td><td>The same data with name and amount filters</td><td>JavaScript, Chart.js</td><td><a href="https://aboabdelhay.github.io/Task-job-Fair/" aria-label="Transactions Dashboard live site">Live</a><a href="https://github.com/aboAbdelhay/Task-job-Fair" aria-label="Transactions Dashboard code">Code</a></td></tr>
+<tr><td>Saraha API</td><td>Anonymous messages, email confirmation and profiles</td><td>Node.js, Express.js, MongoDB</td><td><a href="https://github.com/aboAbdelhay/Saraha-App" aria-label="Saraha API code">Code</a></td></tr>
+<tr><td>Sticky Notes API</td><td>Notes with search, pagination and aggregation</td><td>Node.js, Express.js, MongoDB</td><td><a href="https://github.com/aboAbdelhay/Sticky-Notes" aria-label="Sticky Notes API code">Code</a></td></tr>
+<tr><td>Yummy</td><td>Recipe search by name, category, area and ingredient</td><td>jQuery, Tailwind CSS, MealDB API</td><td><a href="https://aboabdelhay.github.io/yummy/" aria-label="Yummy live site">Live</a><a href="https://github.com/aboAbdelhay/yummy" aria-label="Yummy code">Code</a></td></tr>
+<tr><td>Game Over</td><td>Free-to-play games browser with details pages</td><td>JavaScript, Bootstrap, RapidAPI</td><td><a href="https://aboabdelhay.github.io/game-over/" aria-label="Game Over live site">Live</a><a href="https://github.com/aboAbdelhay/game-over" aria-label="Game Over code">Code</a></td></tr>
+<tr><td>Weather</td><td>Three-day forecast by city or location</td><td>JavaScript, Bootstrap, WeatherAPI</td><td><a href="https://aboabdelhay.github.io/weather/" aria-label="Weather live site">Live</a><a href="https://github.com/aboAbdelhay/weather" aria-label="Weather code">Code</a></td></tr>
+<tr><td>El-Mukhtar</td><td>Warehouse movement form with a printable table</td><td>jQuery, Bootstrap</td><td><a href="https://aboabdelhay.github.io/elmoktar/" aria-label="El-Mukhtar live site">Live</a><a href="https://github.com/aboAbdelhay/elmoktar" aria-label="El-Mukhtar code">Code</a></td></tr>
+<tr><td>Smart Login</td><td>Sign-up, sign-in and user management in the browser</td><td>JavaScript, Bootstrap</td><td><a href="https://aboabdelhay.github.io/smart-login/" aria-label="Smart Login live site">Live</a><a href="https://github.com/aboAbdelhay/smart-login" aria-label="Smart Login code">Code</a></td></tr>
+<tr><td>Bookmark</td><td>Bookmark manager with validation and a data table</td><td>JavaScript, Bootstrap, DataTables</td><td><a href="https://aboabdelhay.github.io/bookmark/" aria-label="Bookmark live site">Live</a><a href="https://github.com/aboAbdelhay/bookmark" aria-label="Bookmark code">Code</a></td></tr>
+<tr><td>Egyptian Party</td><td>Event page with a countdown</td><td>jQuery, Bootstrap</td><td><a href="https://aboabdelhay.github.io/egyptian-party/" aria-label="Egyptian Party live site">Live</a><a href="https://github.com/aboAbdelhay/egyptian-party" aria-label="Egyptian Party code">Code</a></td></tr>
+<tr><td>Flight</td><td>Travel landing page, team project</td><td>HTML, CSS, Bootstrap</td><td><a href="https://aboabdelhay.github.io/flight/" aria-label="Flight live site">Live</a><a href="https://github.com/aboAbdelhay/flight" aria-label="Flight code">Code</a></td></tr>
+<tr><td>Daniels</td><td>Personal portfolio template</td><td>HTML, CSS, Bootstrap</td><td><a href="https://aboabdelhay.github.io/daniels/" aria-label="Daniels live site">Live</a><a href="https://github.com/aboAbdelhay/daniels" aria-label="Daniels code">Code</a></td></tr>
+<tr><td>DevFolio</td><td>Developer portfolio template</td><td>HTML, CSS, Bootstrap</td><td><a href="https://aboabdelhay.github.io/devfolio/" aria-label="DevFolio live site">Live</a><a href="https://github.com/aboAbdelhay/devfolio" aria-label="DevFolio code">Code</a></td></tr>
+<tr><td>Mealify</td><td>Restaurant landing page with dark mode</td><td>HTML, CSS, JavaScript</td><td><a href="https://aboabdelhay.github.io/mealify/" aria-label="Mealify live site">Live</a><a href="https://github.com/aboAbdelhay/mealify" aria-label="Mealify code">Code</a></td></tr>
+</tbody></table>
+</div></section>
+
+<section id="skills" style="padding-top:0"><div class="in">
+<h2>Skills</h2>
+<dl class="sk">
+<dt>Front end</dt><dd>JavaScript, TypeScript, React, Next.js, Redux, React Query, HTML, CSS, SCSS, Tailwind CSS, Bootstrap</dd>
+<dt>Back end</dt><dd>Node.js, Express.js, REST APIs, JWT authentication, role-based access, Joi</dd>
+<dt>Low-code</dt><dd>Mendix Studio Pro 10, domain modelling, page building, custom SCSS theming</dd>
+<dt>Data and tools</dt><dd>MongoDB, Mongoose, Firebase, Git, GitHub, Postman</dd>
+<dt>Familiar with</dt><dd>NestJS, GraphQL, Socket.IO, jQuery</dd>
+<dt>Languages</dt><dd>Arabic (native), English (proficient)</dd>
+</dl>
+<p class="note">I use Claude as a development assistant, including on Dokkanak, Mahmoud Kahraba and Deen w Donia.</p>
+</div></section>
+
+<section id="certificates" class="work"><div class="in">
+<h2>Education and certificates</h2>
+<p style="margin-top:16px">Bachelor’s degree in Computer Science, Thebes Academy, 2019 to 2023. Graduation project: an e-commerce website, graded Excellent.</p>
+<ul class="c">
+<li id="route-mern"><div class="f"><span>Certificate copy requested from Route Academy. It will appear here.</span></div><h3>Full-Stack Web Development Diploma (MERN)</h3><p>Route Academy, March 2024 to March 2025</p></li>
+<li id="sef-front-end"><a href="certificates/sef-front-end-diploma.jpg"><div class="f"><img src="certificates/sef-front-end-diploma.jpg" loading="lazy" alt="Front-End Web Development Diploma certificate"></div><h3>Front-End Web Development Diploma</h3><p>Software Engineering Future, July 2024, score 98.2%</p></a></li>
+<li id="udemy-git"><a href="certificates/udemy-git.jpg"><div class="f"><img src="certificates/udemy-git.jpg" loading="lazy" alt="Git and GitHub Practical Course certificate"></div><h3>Git and GitHub Practical Course</h3><p>Udemy, January 2024</p></a></li>
+<li id="nti-web-design"><a href="certificates/nti-web-design.jpg"><div class="f"><img src="certificates/nti-web-design.jpg" loading="lazy" alt="Web Design, Digital Egypt Youth certificate"></div><h3>Web Design, Digital Egypt Youth</h3><p>NTI, October 2023, score 95%</p></a></li>
+<li id="udemy-javascript"><a href="certificates/udemy-javascript.jpg"><div class="f"><img src="certificates/udemy-javascript.jpg" loading="lazy" alt="JavaScript: The Complete Guide certificate"></div><h3>JavaScript: The Complete Guide</h3><p>Udemy, April 2023, 52.5 hours</p></a></li>
+<li id="7roads"><a href="certificates/7roads-training.jpg"><div class="f"><img src="certificates/7roads-training.jpg" loading="lazy" alt="Web Developer Training certificate"></div><h3>Web Developer Training</h3><p>7Roads, three months, 2023</p></a></li>
+<li id="udacity"><a href="certificates/udacity-web-development.jpg"><div class="f"><img src="certificates/udacity-web-development.jpg" loading="lazy" alt="Web Development Challenger Track certificate"></div><h3>Web Development Challenger Track</h3><p>Udacity and ITIDA, November 2022</p></a></li>
+</ul>
+</div></section>
+</main>
+<footer class="end" id="contact"><section><div class="in">
+<div><h2>Contact</h2><p>Email is the quickest way to reach me.</p>
+<p>Own a shop, a clinic or a small business? See <a href="https://ahmed-sayed-dev.web.app" hreflang="ar">my services site in Arabic</a>.</p></div>
+<ul>
+<li><a href="mailto:ahmed.sayed.abdelhay7@gmail.com">ahmed.sayed.abdelhay7@gmail.com</a></li>
+<li><a href="tel:+201019082714">+20 101 908 2714</a></li>
+<li><a href="https://www.linkedin.com/in/ahmed-sayed-abdelhay">LinkedIn</a></li>
+<li><a href="https://github.com/aboAbdelhay">GitHub</a></li>
+<li><a href="cv/Ahmed_Sayed_Abdelhay_CV.pdf">CV (PDF)</a></li>
+</ul>
+</div></section></footer>
+</body>
 </html>
