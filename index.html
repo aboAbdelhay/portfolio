@@ -11,6 +11,7 @@
 <meta property="og:image" content="https://aboabdelhay.github.io/portfolio/img/ahmed.jpg">
 <link rel="icon" href="img/ahmed.jpg">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <header class="top">
@@ -19,7 +20,7 @@
 <div class="hero" id="top">
 <div>
 <h1>Ahmed Sayed Abdelhay</h1>
-<p class="role">Full-Stack Developer: React, Node.js and Mendix</p>
+<p class="role"><span id="role">Full-Stack Developer: React, Node.js and Mendix</span></p>
 <p class="lead">I build web apps and internal business systems, from the first conversation with the people who will use them to the finished screen.</p>
 <div class="go"><a href="cv/Ahmed_Sayed_Abdelhay_CV.pdf">Open my CV</a><a href="#projects">See projects</a></div>
 </div>
@@ -36,6 +37,7 @@
 <ul>
 <li><b>HR</b>Employee registration, personal data, contracts and terminations.</li>
 <li><b>Employee services</b>Self-service, medical insurance, expenses and vacations.</li>
+<li><b>Marketing and projects</b>Marketing Activities and Project Management modules.</li>
 <li><b>IT ticketing</b>A new interface with its own SCSS theme, now in progress.</li>
 <li><b>Requirements and data</b>Meeting departments, turning their needs into features, and designing the databases behind them.</li>
 </ul>
@@ -82,25 +84,45 @@ src/redux/slices
 </div></section>
 
 <section id="earlier"><div class="in">
-<h2>Earlier and smaller projects</h2>
-<table><thead><tr><th>Project</th><th>What it does</th><th>Built with</th><th>Links</th></tr></thead><tbody>
-<tr><td>Start Framework</td><td>Multi-page portfolio template with routing</td><td>React, Tailwind CSS</td><td><a href="https://start-framework-n3wu.vercel.app/" aria-label="Start Framework live site">Live</a><a href="https://github.com/aboAbdelhay/start-framework" aria-label="Start Framework code">Code</a></td></tr>
-<tr><td>Customer Transactions</td><td>Customer table with a transactions chart</td><td>React, Chart.js</td><td><a href="https://github.com/aboAbdelhay/jop-fair" aria-label="Customer Transactions code">Code</a></td></tr>
-<tr><td>Transactions Dashboard</td><td>The same data with name and amount filters</td><td>JavaScript, Chart.js</td><td><a href="https://aboabdelhay.github.io/Task-job-Fair/" aria-label="Transactions Dashboard live site">Live</a><a href="https://github.com/aboAbdelhay/Task-job-Fair" aria-label="Transactions Dashboard code">Code</a></td></tr>
-<tr><td>Saraha API</td><td>Anonymous messages, email confirmation and profiles</td><td>Node.js, Express.js, MongoDB</td><td><a href="https://github.com/aboAbdelhay/Saraha-App" aria-label="Saraha API code">Code</a></td></tr>
-<tr><td>Sticky Notes API</td><td>Notes with search, pagination and aggregation</td><td>Node.js, Express.js, MongoDB</td><td><a href="https://github.com/aboAbdelhay/Sticky-Notes" aria-label="Sticky Notes API code">Code</a></td></tr>
-<tr><td>Yummy</td><td>Recipe search by name, category, area and ingredient</td><td>jQuery, Tailwind CSS, MealDB API</td><td><a href="https://aboabdelhay.github.io/yummy/" aria-label="Yummy live site">Live</a><a href="https://github.com/aboAbdelhay/yummy" aria-label="Yummy code">Code</a></td></tr>
-<tr><td>Game Over</td><td>Free-to-play games browser with details pages</td><td>JavaScript, Bootstrap, RapidAPI</td><td><a href="https://aboabdelhay.github.io/game-over/" aria-label="Game Over live site">Live</a><a href="https://github.com/aboAbdelhay/game-over" aria-label="Game Over code">Code</a></td></tr>
-<tr><td>Weather</td><td>Three-day forecast by city or location</td><td>JavaScript, Bootstrap, WeatherAPI</td><td><a href="https://aboabdelhay.github.io/weather/" aria-label="Weather live site">Live</a><a href="https://github.com/aboAbdelhay/weather" aria-label="Weather code">Code</a></td></tr>
-<tr><td>El-Mukhtar</td><td>Warehouse movement form with a printable table</td><td>jQuery, Bootstrap</td><td><a href="https://aboabdelhay.github.io/elmoktar/" aria-label="El-Mukhtar live site">Live</a><a href="https://github.com/aboAbdelhay/elmoktar" aria-label="El-Mukhtar code">Code</a></td></tr>
-<tr><td>Smart Login</td><td>Sign-up, sign-in and user management in the browser</td><td>JavaScript, Bootstrap</td><td><a href="https://aboabdelhay.github.io/smart-login/" aria-label="Smart Login live site">Live</a><a href="https://github.com/aboAbdelhay/smart-login" aria-label="Smart Login code">Code</a></td></tr>
-<tr><td>Bookmark</td><td>Bookmark manager with validation and a data table</td><td>JavaScript, Bootstrap, DataTables</td><td><a href="https://aboabdelhay.github.io/bookmark/" aria-label="Bookmark live site">Live</a><a href="https://github.com/aboAbdelhay/bookmark" aria-label="Bookmark code">Code</a></td></tr>
-<tr><td>Egyptian Party</td><td>Event page with a countdown</td><td>jQuery, Bootstrap</td><td><a href="https://aboabdelhay.github.io/egyptian-party/" aria-label="Egyptian Party live site">Live</a><a href="https://github.com/aboAbdelhay/egyptian-party" aria-label="Egyptian Party code">Code</a></td></tr>
-<tr><td>Flight</td><td>Travel landing page, team project</td><td>HTML, CSS, Bootstrap</td><td><a href="https://aboabdelhay.github.io/flight/" aria-label="Flight live site">Live</a><a href="https://github.com/aboAbdelhay/flight" aria-label="Flight code">Code</a></td></tr>
-<tr><td>Daniels</td><td>Personal portfolio template</td><td>HTML, CSS, Bootstrap</td><td><a href="https://aboabdelhay.github.io/daniels/" aria-label="Daniels live site">Live</a><a href="https://github.com/aboAbdelhay/daniels" aria-label="Daniels code">Code</a></td></tr>
-<tr><td>DevFolio</td><td>Developer portfolio template</td><td>HTML, CSS, Bootstrap</td><td><a href="https://aboabdelhay.github.io/devfolio/" aria-label="DevFolio live site">Live</a><a href="https://github.com/aboAbdelhay/devfolio" aria-label="DevFolio code">Code</a></td></tr>
-<tr><td>Mealify</td><td>Restaurant landing page with dark mode</td><td>HTML, CSS, JavaScript</td><td><a href="https://aboabdelhay.github.io/mealify/" aria-label="Mealify live site">Live</a><a href="https://github.com/aboAbdelhay/mealify" aria-label="Mealify code">Code</a></td></tr>
-</tbody></table>
+<h2>More projects</h2>
+<div class="fl" role="group" aria-label="Filter projects"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="react">React</button><button aria-pressed="false" data-f="node">Node.js</button><button aria-pressed="false" data-f="js">JavaScript</button><button aria-pressed="false" data-f="css">HTML and CSS</button></div>
+<ul class="g">
+<li data-k="react"><a class="pic" href="https://start-framework-n3wu.vercel.app/" tabindex="-1" aria-hidden="true"><img src="img/more/start-framework.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Start Framework</h3><p>Multi-page portfolio template with client-side routing.</p><p class="t">React, Tailwind CSS</p><div class="l"><a href="https://start-framework-n3wu.vercel.app/" aria-label="Start Framework, live site">Live site</a><a href="https://github.com/aboAbdelhay/start-framework" aria-label="Start Framework, code">Code</a></div></li>
+<li data-k="react"><a class="pic" href="https://github.com/aboAbdelhay/jop-fair" tabindex="-1" aria-hidden="true"><pre aria-hidden="true">GET /customers
+GET /transactions
+
+&lt;CustomersTable /&gt;
+&lt;TransactionsChart /&gt;</pre></a><h3>Customer Transactions</h3><p>Customer table with a chart for the selected customer.</p><p class="t">React, Chart.js</p><div class="l"><a href="https://github.com/aboAbdelhay/jop-fair" aria-label="Customer Transactions, code">Code</a></div></li>
+<li data-k="node"><a class="pic" href="https://github.com/aboAbdelhay/Saraha-App" tabindex="-1" aria-hidden="true"><pre aria-hidden="true"><b>POST</b>  /auth/signup
+<b>PATCH</b> /auth/confirm-email
+<b>POST</b>  /auth/login
+<b>GET</b>   /user/profile
+<b>POST</b>  /message</pre></a><h3>Saraha API</h3><p>Anonymous messages, email confirmation and profiles.</p><p class="t">Node.js, Express.js, MongoDB</p><div class="l"><a href="https://github.com/aboAbdelhay/Saraha-App" aria-label="Saraha API, code">Code</a></div></li>
+<li data-k="node"><a class="pic" href="https://github.com/aboAbdelhay/Sticky-Notes" tabindex="-1" aria-hidden="true"><pre aria-hidden="true"><b>POST</b>   /notes
+<b>PATCH</b>  /notes/:noteId
+<b>DELETE</b> /notes/:noteId
+<b>GET</b>    /notes/note-by-content
+<b>GET</b>    /notes/aggregate</pre></a><h3>Sticky Notes API</h3><p>Notes with search, pagination and aggregation.</p><p class="t">Node.js, Express.js, MongoDB</p><div class="l"><a href="https://github.com/aboAbdelhay/Sticky-Notes" aria-label="Sticky Notes API, code">Code</a></div></li>
+<li data-k="js"><a class="pic" href="https://aboabdelhay.github.io/yummy/" tabindex="-1" aria-hidden="true"><img src="img/more/yummy.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Yummy</h3><p>Recipe search by name, category, area and ingredient.</p><p class="t">jQuery, Tailwind CSS, MealDB API</p><div class="l"><a href="https://aboabdelhay.github.io/yummy/" aria-label="Yummy, live site">Live site</a><a href="https://github.com/aboAbdelhay/yummy" aria-label="Yummy, code">Code</a></div></li>
+<li data-k="js"><a class="pic" href="https://aboabdelhay.github.io/game-over/" tabindex="-1" aria-hidden="true"><img src="img/more/game-over.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Game Over</h3><p>Free-to-play games by category, with details pages.</p><p class="t">JavaScript, Bootstrap, RapidAPI</p><div class="l"><a href="https://aboabdelhay.github.io/game-over/" aria-label="Game Over, live site">Live site</a><a href="https://github.com/aboAbdelhay/game-over" aria-label="Game Over, code">Code</a></div></li>
+<li data-k="js"><a class="pic" href="https://aboabdelhay.github.io/weather/" tabindex="-1" aria-hidden="true"><img src="img/more/weather.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Weather</h3><p>Three-day forecast by city or location.</p><p class="t">JavaScript, Bootstrap, WeatherAPI</p><div class="l"><a href="https://aboabdelhay.github.io/weather/" aria-label="Weather, live site">Live site</a><a href="https://github.com/aboAbdelhay/weather" aria-label="Weather, code">Code</a></div></li>
+<li data-k="js"><a class="pic" href="https://aboabdelhay.github.io/elmoktar/" tabindex="-1" aria-hidden="true"><img src="img/more/elmoktar.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>El-Mukhtar</h3><p>Warehouse movement form with a printable table.</p><p class="t">jQuery, Bootstrap</p><div class="l"><a href="https://aboabdelhay.github.io/elmoktar/" aria-label="El-Mukhtar, live site">Live site</a><a href="https://github.com/aboAbdelhay/elmoktar" aria-label="El-Mukhtar, code">Code</a></div></li>
+<li data-k="js"><a class="pic" href="https://aboabdelhay.github.io/Task-job-Fair/" tabindex="-1" aria-hidden="true"><img src="img/more/Task-job-Fair.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Transactions Dashboard</h3><p>Customer transactions with name and amount filters.</p><p class="t">JavaScript, Chart.js</p><div class="l"><a href="https://aboabdelhay.github.io/Task-job-Fair/" aria-label="Transactions Dashboard, live site">Live site</a><a href="https://github.com/aboAbdelhay/Task-job-Fair" aria-label="Transactions Dashboard, code">Code</a></div></li>
+<li data-k="js"><a class="pic" href="https://aboabdelhay.github.io/smart-login/" tabindex="-1" aria-hidden="true"><img src="img/more/smart-login.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Smart Login</h3><p>Sign-up, sign-in and user management in the browser.</p><p class="t">JavaScript, Bootstrap</p><div class="l"><a href="https://aboabdelhay.github.io/smart-login/" aria-label="Smart Login, live site">Live site</a><a href="https://github.com/aboAbdelhay/smart-login" aria-label="Smart Login, code">Code</a></div></li>
+<li data-k="js"><a class="pic" href="https://aboabdelhay.github.io/bookmark/" tabindex="-1" aria-hidden="true"><img src="img/more/bookmark.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Bookmark</h3><p>Bookmark manager with validation and a data table.</p><p class="t">JavaScript, Bootstrap, DataTables</p><div class="l"><a href="https://aboabdelhay.github.io/bookmark/" aria-label="Bookmark, live site">Live site</a><a href="https://github.com/aboAbdelhay/bookmark" aria-label="Bookmark, code">Code</a></div></li>
+<li data-k="js"><a class="pic" href="https://aboabdelhay.github.io/egyptian-party/" tabindex="-1" aria-hidden="true"><img src="img/more/egyptian-party.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Egyptian Party</h3><p>Event page with a live countdown.</p><p class="t">jQuery, Bootstrap</p><div class="l"><a href="https://aboabdelhay.github.io/egyptian-party/" aria-label="Egyptian Party, live site">Live site</a><a href="https://github.com/aboAbdelhay/egyptian-party" aria-label="Egyptian Party, code">Code</a></div></li>
+<li data-k="js"><a class="pic" href="https://aboabdelhay.github.io/quotes-app/" tabindex="-1" aria-hidden="true"><img src="img/more/quotes-app.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Quotes App</h3><p>A random quote at the press of a button.</p><p class="t">JavaScript, Bootstrap</p><div class="l"><a href="https://aboabdelhay.github.io/quotes-app/" aria-label="Quotes App, live site">Live site</a><a href="https://github.com/aboAbdelhay/quotes-app" aria-label="Quotes App, code">Code</a></div></li>
+<li data-k="js"><a class="pic" href="https://aboabdelhay.github.io/total-salary/" tabindex="-1" aria-hidden="true"><img src="img/more/total-salary.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Salary Calculator</h3><p>Works out a salary after yearly increases.</p><p class="t">JavaScript, Bootstrap</p><div class="l"><a href="https://aboabdelhay.github.io/total-salary/" aria-label="Salary Calculator, live site">Live site</a><a href="https://github.com/aboAbdelhay/total-salary" aria-label="Salary Calculator, code">Code</a></div></li>
+<li data-k="css"><a class="pic" href="https://aboabdelhay.github.io/mealify/" tabindex="-1" aria-hidden="true"><img src="img/more/mealify.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Mealify</h3><p>Restaurant landing page with dark mode.</p><p class="t">HTML, CSS, JavaScript</p><div class="l"><a href="https://aboabdelhay.github.io/mealify/" aria-label="Mealify, live site">Live site</a><a href="https://github.com/aboAbdelhay/mealify" aria-label="Mealify, code">Code</a></div></li>
+<li data-k="css"><a class="pic" href="https://aboabdelhay.github.io/flight/" tabindex="-1" aria-hidden="true"><img src="img/more/flight.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Flight</h3><p>Travel landing page, made as a team project.</p><p class="t">HTML, CSS, Bootstrap</p><div class="l"><a href="https://aboabdelhay.github.io/flight/" aria-label="Flight, live site">Live site</a><a href="https://github.com/aboAbdelhay/flight" aria-label="Flight, code">Code</a></div></li>
+<li data-k="css"><a class="pic" href="https://aboabdelhay.github.io/daniels/" tabindex="-1" aria-hidden="true"><img src="img/more/daniels.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Daniels</h3><p>Personal portfolio template.</p><p class="t">HTML, CSS, Bootstrap</p><div class="l"><a href="https://aboabdelhay.github.io/daniels/" aria-label="Daniels, live site">Live site</a><a href="https://github.com/aboAbdelhay/daniels" aria-label="Daniels, code">Code</a></div></li>
+<li data-k="css"><a class="pic" href="https://aboabdelhay.github.io/devfolio/" tabindex="-1" aria-hidden="true"><img src="img/more/devfolio.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>DevFolio</h3><p>Developer portfolio template.</p><p class="t">HTML, CSS, Bootstrap</p><div class="l"><a href="https://aboabdelhay.github.io/devfolio/" aria-label="DevFolio, live site">Live site</a><a href="https://github.com/aboAbdelhay/devfolio" aria-label="DevFolio, code">Code</a></div></li>
+<li data-k="css"><a class="pic" href="https://aboabdelhay.github.io/fokir/" tabindex="-1" aria-hidden="true"><img src="img/more/fokir.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Fokir</h3><p>Personal portfolio page.</p><p class="t">HTML, CSS</p><div class="l"><a href="https://aboabdelhay.github.io/fokir/" aria-label="Fokir, live site">Live site</a><a href="https://github.com/aboAbdelhay/fokir" aria-label="Fokir, code">Code</a></div></li>
+<li data-k="css"><a class="pic" href="https://aboabdelhay.github.io/rocker/" tabindex="-1" aria-hidden="true"><img src="img/more/rocker.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Rocker</h3><p>Chair store landing page.</p><p class="t">HTML, CSS</p><div class="l"><a href="https://aboabdelhay.github.io/rocker/" aria-label="Rocker, live site">Live site</a><a href="https://github.com/aboAbdelhay/rocker" aria-label="Rocker, code">Code</a></div></li>
+<li data-k="css"><a class="pic" href="https://aboabdelhay.github.io/bakery/" tabindex="-1" aria-hidden="true"><img src="img/more/bakery.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Creative Agency</h3><p>Agency landing page with pricing and team.</p><p class="t">HTML, CSS</p><div class="l"><a href="https://aboabdelhay.github.io/bakery/" aria-label="Creative Agency, live site">Live site</a><a href="https://github.com/aboAbdelhay/bakery" aria-label="Creative Agency, code">Code</a></div></li>
+<li data-k="css"><a class="pic" href="https://aboabdelhay.github.io/baking/" tabindex="-1" aria-hidden="true"><img src="img/more/baking.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Family Bakery</h3><p>Bakery page with offers, gallery and location.</p><p class="t">HTML, CSS</p><div class="l"><a href="https://aboabdelhay.github.io/baking/" aria-label="Family Bakery, live site">Live site</a><a href="https://github.com/aboAbdelhay/baking" aria-label="Family Bakery, code">Code</a></div></li>
+<li data-k="css"><a class="pic" href="https://aboabdelhay.github.io/grid-masterclass/" tabindex="-1" aria-hidden="true"><img src="img/more/grid-masterclass.jpg" loading="lazy" width="800" height="366" alt=""></a><h3>Grid Masterclass</h3><p>A layout exercise in CSS Grid.</p><p class="t">HTML, CSS Grid</p><div class="l"><a href="https://aboabdelhay.github.io/grid-masterclass/" aria-label="Grid Masterclass, live site">Live site</a><a href="https://github.com/aboAbdelhay/grid-masterclass" aria-label="Grid Masterclass, code">Code</a></div></li>
+</ul>
 </div></section>
 
 <section id="skills" style="padding-top:0"><div class="in">
@@ -141,5 +163,7 @@ src/redux/slices
 <li><a href="cv/Ahmed_Sayed_Abdelhay_CV.pdf">CV (PDF)</a></li>
 </ul>
 </div></section></footer>
+<a class="up" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></a>
+<script src="main.js"></script>
 </body>
 </html>

@@ -43,6 +43,8 @@ h1{font-size:clamp(44px,7.2vw,88px);letter-spacing:-.035em}
 .p{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(40px,6vw,76px)}
 .p>a img,.p>pre{width:100%;border:1px solid var(--line);border-radius:8px}
 .p>a{display:block}
+.p:nth-of-type(even){grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
+.p:nth-of-type(even)>:first-child{order:2}
 .p h3{font-size:clamp(25px,2.8vw,32px)}
 .p p{margin-top:12px}
 .p .t{color:var(--soft);font-size:15.5px}
@@ -51,12 +53,36 @@ h1{font-size:clamp(44px,7.2vw,88px);letter-spacing:-.035em}
 pre{margin:0;background:var(--ink);color:#eef0f4;padding:clamp(18px,2.6vw,30px);font:14px/1.95 ui-monospace,Consolas,monospace;overflow-x:auto}
 pre b{color:var(--sun);font-weight:600}
 
-table{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px}
-th{text-align:left;font-weight:700;color:var(--soft)}
-th,td{padding:12px 16px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
-td:first-child{font-weight:700}
-td:last-child{white-space:nowrap}
-td a+a{margin-left:16px}
+.fl{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.fl button{font:inherit;font-weight:700;min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);cursor:pointer}
+.fl button:hover{background:#f4f5f7}
+.fl button[aria-pressed=true]{background:var(--sun)}
+.g{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:40px 28px;margin-top:32px}
+.g .pic{display:block;aspect-ratio:2.184;overflow:hidden;border:1px solid var(--line);border-radius:6px;background:var(--ink)}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.g li:hover img{transform:scale(1.07)}
+.g .pic{text-decoration:none}
+.g pre{padding:16px 18px;font-size:12.5px;line-height:1.7;overflow:hidden}
+.g h3{font-size:20px;margin-top:14px;letter-spacing:-.01em}
+.g p{margin-top:4px}
+.g .t{color:var(--soft);font-size:15px}
+.g .l{display:flex;gap:20px;font-weight:700}
+.g .l a{padding-block:8px}
+.g li.in2{animation:pop .45s both}
+@keyframes pop{from{opacity:0;transform:scale(.94)}}
+
+.up{position:fixed;right:20px;bottom:20px;width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:var(--ink);color:#fff;opacity:0;visibility:hidden;transform:translateY(16px);transition:.3s}
+.up.on{opacity:1;visibility:visible;transform:none}
+.up:hover{background:var(--blue)}
+.role{min-height:1.25em}
+.role.ty span::after{content:"";display:inline-block;width:3px;height:1em;margin-left:4px;background:currentColor;vertical-align:-.12em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.js .L,.js .Rt,.js .U{opacity:0;transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .L{transform:translateX(-90px)}.js .Rt{transform:translateX(90px)}.js .U{transform:translateY(40px)}
+.js .see.see{opacity:1;transform:none}
+.p>a img{transition:transform .5s,box-shadow .5s}
+.p>a:hover img{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 22px 40px -18px rgb(21 23 28/.45)}
+.go a{transition:background .2s,color .2s}
 
 .sk{display:grid;grid-template-columns:170px minmax(0,1fr);margin-top:28px}
 .sk>*{padding:13px 0;border-bottom:1px solid var(--line)}
@@ -87,9 +113,9 @@ td a+a{margin-left:16px}
  .hero>div{padding-bottom:0}
  .hero img{aspect-ratio:1}
  .sk{grid-template-columns:1fr}.sk dt{border:0;padding-bottom:0}.sk dd{padding-top:2px}
- thead{display:none}
- tr{display:block;padding-block:12px;border-bottom:1px solid var(--line)}
- td{display:block;border:0;padding:2px 0}
- td a{display:inline-block;padding-block:8px}
+ .p:nth-of-type(even){grid-template-columns:minmax(0,1fr)}
+ .p:nth-of-type(even)>:first-child{order:0}
+ .role{min-height:2.5em}
+ .js .L{transform:translateX(-40px)}.js .Rt{transform:translateX(40px)}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .L,.js .Rt,.js .U{opacity:1;transform:none}}

@@ -10,11 +10,12 @@ My portfolio: experience, projects, certificates and CV.
 |---|---|
 | `index.html` | The whole page |
 | `style.css` | All styles |
-| `img/` | Photo and project screenshots |
+| `main.js` | Scroll effects, typed headline, project filter |
+| `img/` | Photo and project screenshots. `img/more/` holds the smaller projects |
 | `certificates/` | Certificate images |
 | `cv/` | The CV linked from the page |
 
-Plain HTML and CSS, with no build step. Open `index.html` to run it.
+Plain HTML, CSS and JavaScript, with no build step or library. Open `index.html` to run it.
 
 ## Adding the Route Academy certificate
 
